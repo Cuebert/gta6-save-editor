@@ -1,0 +1,9 @@
+*.exe
+*.pdb
+*.zip
+*.viss
+*.asav
+*.jsav
+SARC*/
+work/
+outputs/
